@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-06 11:01 KST",
-    "generatedAt": "2026-12-06T02:01:05.569Z",
+    "asOf": "2026-12-07 11:13 KST",
+    "generatedAt": "2026-12-07T02:13:11.119Z",
     "source": "Npay · CNBC · ECB · CNN",
     "marketStatus": {
       "us": {
@@ -53,39 +53,39 @@
       "label": "美 10Y",
       "region": "BOND",
       "unit": "%",
-      "value": 5.016,
-      "change": -0.06,
-      "changePct": -1.18
+      "value": 5.04,
+      "change": 0.018,
+      "changePct": 0.36
     },
     {
       "id": "ust30",
       "label": "美 30Y",
       "region": "BOND",
       "unit": "%",
-      "value": 5.373,
-      "change": -0.045,
-      "changePct": 0.68
+      "value": 5.396,
+      "change": 0.018,
+      "changePct": -0.27
     },
     {
       "id": "kospi",
       "label": "KOSPI",
       "region": "KR",
-      "value": 5241.55,
-      "change": -276.72,
-      "changePct": -5.01
+      "value": 5293.03,
+      "change": 51.48,
+      "changePct": 0.98
     },
     {
       "id": "kosdaq",
       "label": "KOSDAQ",
       "region": "KR",
-      "value": 711.39,
-      "change": -44.74,
-      "changePct": -5.92
+      "value": 715.35,
+      "change": 3.96,
+      "changePct": 0.56
     }
   ],
   "fearGreed": {
     "value": 40,
-    "valueExact": 39.86,
+    "valueExact": 39.83,
     "label": "Fear",
     "asOf": "2026-12-04T23:59:54+00:00",
     "previous": {
@@ -98,43 +98,43 @@
       {
         "name": "Market Momentum",
         "desc": "S&P 500 vs 125일 이평선",
-        "value": 32,
-        "label": "Fear"
-      },
-      {
-        "name": "Stock Price Strength",
-        "desc": "52주 신고가/신저가",
         "value": 49,
         "label": "Neutral"
       },
       {
+        "name": "Stock Price Strength",
+        "desc": "52주 신고가/신저가",
+        "value": 45,
+        "label": "Fear"
+      },
+      {
         "name": "Stock Price Breadth",
         "desc": "McClellan Volume Summation",
-        "value": 47,
-        "label": "Neutral"
+        "value": 40,
+        "label": "Fear"
       },
       {
         "name": "Put/Call Options",
         "desc": "5일 평균 풋콜 비율",
-        "value": 45,
+        "value": 35,
         "label": "Fear"
       },
       {
         "name": "Market Volatility",
         "desc": "VIX 및 50일 이평",
-        "value": 42,
+        "value": 31,
         "label": "Fear"
       },
       {
         "name": "Safe Haven Demand",
         "desc": "주식 vs 채권 20일 수익률",
-        "value": 40,
-        "label": "Fear"
+        "value": 46,
+        "label": "Neutral"
       },
       {
         "name": "Junk Bond Demand",
         "desc": "투자등급-정크본드 스프레드",
-        "value": 38,
+        "value": 41,
         "label": "Fear"
       }
     ]
@@ -427,19 +427,18 @@
       "exchange": "KOSPI",
       "currency": "KRW",
       "isETF": true,
-      "price": 7335,
-      "change": 25,
-      "changePct": 0.34,
-      "prevClose": 7310,
-      "open": 7250,
+      "price": 7295,
+      "change": -40,
+      "changePct": -0.55,
+      "prevClose": 7335,
+      "open": 7320,
       "dayHigh": 7335,
-      "dayLow": 7250,
+      "dayLow": 7295,
       "week52High": 7590,
       "week52Low": 6968,
-      "volume": "318.6K",
-      "rsi": 46.26,
+      "volume": "113.8K",
+      "rsi": 42.98,
       "sparkline": [
-        7285,
         7285,
         7320,
         7280,
@@ -456,10 +455,11 @@
         7375,
         7305,
         7310,
-        7335
+        7335,
+        7295
       ],
       "foreignRate": 0.01,
-      "latestDate": "20261204"
+      "latestDate": "20261207"
     }
   ],
   "krStocks": [
@@ -468,19 +468,18 @@
       "nameKr": "삼성전자",
       "exchange": "KOSPI",
       "currency": "KRW",
-      "price": 190900,
-      "change": -9100,
-      "changePct": -4.55,
-      "prevClose": 200000,
-      "open": 207500,
-      "dayHigh": 210500,
-      "dayLow": 188400,
+      "price": 189500,
+      "change": -1400,
+      "changePct": -0.73,
+      "prevClose": 190900,
+      "open": 193000,
+      "dayHigh": 193700,
+      "dayLow": 183100,
       "week52High": 286500,
       "week52Low": 166900,
-      "volume": "26.1M",
-      "rsi": 45.89,
+      "volume": "7.9M",
+      "rsi": 45.26,
       "sparkline": [
-        208000,
         206500,
         209000,
         195000,
@@ -497,29 +496,29 @@
         194800,
         192000,
         200000,
-        190900
+        190900,
+        189500
       ],
-      "foreignRate": 46.06,
-      "latestDate": "20261204"
+      "foreignRate": 46.02,
+      "latestDate": "20261207"
     },
     {
       "ticker": "000660",
       "nameKr": "SK하이닉스",
       "exchange": "KOSPI",
       "currency": "KRW",
-      "price": 1268000,
-      "change": -64000,
-      "changePct": -4.8,
-      "prevClose": 1332000,
-      "open": 1387000,
-      "dayHigh": 1431000,
-      "dayLow": 1245000,
+      "price": 1252000,
+      "change": -16000,
+      "changePct": -1.26,
+      "prevClose": 1268000,
+      "open": 1280000,
+      "dayHigh": 1285000,
+      "dayLow": 1207000,
       "week52High": 1879000,
       "week52Low": 1014000,
-      "volume": "5.7M",
-      "rsi": 51.28,
+      "volume": "1.5M",
+      "rsi": 50.23,
       "sparkline": [
-        1291000,
         1241000,
         1233000,
         1118000,
@@ -536,10 +535,11 @@
         1286000,
         1265000,
         1332000,
-        1268000
+        1268000,
+        1252000
       ],
-      "foreignRate": 49.59,
-      "latestDate": "20261204"
+      "foreignRate": 49.51,
+      "latestDate": "20261207"
     }
   ]
 }
