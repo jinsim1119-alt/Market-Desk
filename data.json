@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-19 09:03 KST",
-    "generatedAt": "2026-12-19T00:03:21.805Z",
+    "asOf": "2026-12-20 08:42 KST",
+    "generatedAt": "2026-12-19T23:42:07.356Z",
     "source": "Npay · CNBC · ECB · CNN",
     "marketStatus": {
       "us": {
@@ -87,7 +87,7 @@
     "value": 40,
     "valueExact": 40.43,
     "label": "Fear",
-    "asOf": "2026-12-18T23:46:43+00:00",
+    "asOf": "2026-12-18T23:59:51+00:00",
     "previous": {
       "yesterday": 32,
       "weekAgo": 28,
@@ -197,7 +197,7 @@
       "dayLow": 73.88,
       "week52High": 100.77,
       "week52Low": 63.52,
-      "volume": "5.4M",
+      "volume": "5.6M",
       "rsi": 54.87,
       "sparkline": [
         69.07,
@@ -236,7 +236,7 @@
       "dayLow": 134.57,
       "week52High": 239.24,
       "week52Low": 119.22,
-      "volume": "3.7억",
+      "volume": "3.8억",
       "rsi": 46.06,
       "sparkline": [
         155.38,
@@ -275,7 +275,7 @@
       "dayLow": 276.03,
       "week52High": 354.97,
       "week52Low": 262.57,
-      "volume": "57.2M",
+      "volume": "59.7M",
       "rsi": 49.24,
       "sparkline": [
         279.05,
@@ -314,7 +314,7 @@
       "dayLow": 374.591,
       "week52High": 424.76,
       "week52Low": 343.69,
-      "volume": "56.8M",
+      "volume": "57.4M",
       "rsi": 55.25,
       "sparkline": [
         384.68,
@@ -396,7 +396,7 @@
       "dayLow": 20.72,
       "week52High": 21.15,
       "week52Low": 19.885,
-      "volume": "954.6K",
+      "volume": "957.4K",
       "rsi": 47.14,
       "sparkline": [
         20.98,
