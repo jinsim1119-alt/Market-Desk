@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-25 10:01 KST",
-    "generatedAt": "2026-12-25T01:01:20.646Z",
+    "asOf": "2026-12-26 09:50 KST",
+    "generatedAt": "2026-12-26T00:50:55.569Z",
     "source": "Npay · CNBC · ECB · CNN",
     "marketStatus": {
       "us": {
@@ -36,8 +36,8 @@
       "label": "PHLX 반도체",
       "region": "US",
       "value": 9743.25,
-      "change": -88.01,
-      "changePct": -0.9
+      "change": 0,
+      "changePct": 0
     },
     {
       "id": "usdkrw",
@@ -314,7 +314,7 @@
       "dayLow": 393,
       "week52High": 424.76,
       "week52Low": 343.69,
-      "volume": "13.7M",
+      "volume": "13.8M",
       "rsi": 55.42,
       "sparkline": [
         424.46,
