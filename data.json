@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2026-12-29 12:26 KST",
-    "generatedAt": "2026-12-29T03:26:38.893Z",
+    "asOf": "2026-12-30 10:45 KST",
+    "generatedAt": "2026-12-30T01:45:06.699Z",
     "source": "Npay · CNBC · ECB · CNN",
     "marketStatus": {
       "us": {
@@ -19,43 +19,43 @@
       "id": "spx",
       "label": "S&P 500",
       "region": "US",
-      "value": 7418.97,
-      "change": -11.96,
-      "changePct": -0.16
+      "value": 7393.4,
+      "change": -25.57,
+      "changePct": -0.34
     },
     {
       "id": "ndx",
       "label": "NASDAQ 100",
       "region": "US",
-      "value": 27924.63,
-      "change": -78.88,
-      "changePct": -0.28
+      "value": 27755.77,
+      "change": -168.87,
+      "changePct": -0.61
     },
     {
       "id": "sox",
       "label": "PHLX 반도체",
       "region": "US",
-      "value": 9825.07,
-      "change": 81.82,
-      "changePct": 0.84
+      "value": 9634.8,
+      "change": -190.28,
+      "changePct": -1.94
     },
     {
       "id": "usdkrw",
       "label": "USD/KRW",
       "region": "FX",
       "unit": "₩",
-      "value": 1339.4,
-      "change": 4.65,
-      "changePct": 0.35
+      "value": 1331.27,
+      "change": -8.13,
+      "changePct": -0.61
     },
     {
       "id": "ust10",
       "label": "美 10Y",
       "region": "BOND",
       "unit": "%",
-      "value": 5.056,
-      "change": 0.02,
-      "changePct": 0.4
+      "value": 5.064,
+      "change": 0,
+      "changePct": 0
     },
     {
       "id": "ust30",
@@ -63,73 +63,73 @@
       "region": "BOND",
       "unit": "%",
       "value": 5.458,
-      "change": 0.02,
-      "changePct": -0.29
+      "change": -0.002,
+      "changePct": 0.04
     },
     {
       "id": "kospi",
       "label": "KOSPI",
       "region": "KR",
-      "value": 5223.42,
-      "change": 84.33,
-      "changePct": 1.64
+      "value": 5165.28,
+      "change": -73.16,
+      "changePct": -1.4
     },
     {
       "id": "kosdaq",
       "label": "KOSDAQ",
       "region": "KR",
-      "value": 753.38,
-      "change": 15.68,
-      "changePct": 2.13
+      "value": 768.62,
+      "change": 6.82,
+      "changePct": 0.9
     }
   ],
   "fearGreed": {
-    "value": 52,
-    "valueExact": 52.29,
+    "value": 49,
+    "valueExact": 49.17,
     "label": "Neutral",
-    "asOf": "2026-12-28T23:59:42+00:00",
+    "asOf": "2026-12-29T23:59:46+00:00",
     "previous": {
-      "yesterday": 54,
-      "weekAgo": 43,
+      "yesterday": 52,
+      "weekAgo": 49,
       "monthAgo": 29,
-      "yearAgo": 55
+      "yearAgo": 48
     },
     "components": [
       {
         "name": "Market Momentum",
         "desc": "S&P 500 vs 125일 이평선",
-        "value": 55,
-        "label": "Neutral"
+        "value": 44,
+        "label": "Fear"
       },
       {
         "name": "Stock Price Strength",
         "desc": "52주 신고가/신저가",
-        "value": 44,
+        "value": 45,
         "label": "Fear"
       },
       {
         "name": "Stock Price Breadth",
         "desc": "McClellan Volume Summation",
-        "value": 53,
+        "value": 46,
         "label": "Neutral"
       },
       {
         "name": "Put/Call Options",
         "desc": "5일 평균 풋콜 비율",
-        "value": 62,
-        "label": "Greed"
+        "value": 47,
+        "label": "Neutral"
       },
       {
         "name": "Market Volatility",
         "desc": "VIX 및 50일 이평",
-        "value": 51,
+        "value": 48,
         "label": "Neutral"
       },
       {
         "name": "Safe Haven Demand",
         "desc": "주식 vs 채권 20일 수익률",
-        "value": 60,
-        "label": "Greed"
+        "value": 49,
+        "label": "Neutral"
       },
       {
         "name": "Junk Bond Demand",
@@ -147,19 +147,18 @@
       "currency": "USD",
       "isETF": true,
       "isLeveraged": "3x",
-      "price": 39.64,
-      "change": 0.87,
-      "changePct": 2.24,
-      "prevClose": 38.77,
-      "open": 36.9,
-      "dayHigh": 40.205,
-      "dayLow": 36.4104,
+      "price": 37.2,
+      "change": -2.44,
+      "changePct": -6.16,
+      "prevClose": 39.64,
+      "open": 38.07,
+      "dayHigh": 39.08,
+      "dayLow": 36.66,
       "week52High": 164.27,
       "week52Low": 30.14,
-      "volume": "1.7억",
-      "rsi": 45.5,
+      "volume": "1.4억",
+      "rsi": 43.3,
       "sparkline": [
-        42.1,
         47.62,
         38.2,
         33.36,
@@ -176,10 +175,11 @@
         38.15,
         40.05,
         38.77,
-        39.64
+        39.64,
+        37.2
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "QLD",
@@ -188,19 +188,18 @@
       "currency": "USD",
       "isETF": true,
       "isLeveraged": "2x",
-      "price": 77.29,
-      "change": -0.52,
-      "changePct": -0.67,
-      "prevClose": 77.81,
-      "open": 76.73,
-      "dayHigh": 77.46,
-      "dayLow": 75.8299,
+      "price": 76.4,
+      "change": -0.89,
+      "changePct": -1.15,
+      "prevClose": 77.29,
+      "open": 76.8,
+      "dayHigh": 77.44,
+      "dayLow": 76.08,
       "week52High": 100.77,
       "week52Low": 63.52,
-      "volume": "4.4M",
-      "rsi": 54.48,
+      "volume": "4.0M",
+      "rsi": 52.76,
       "sparkline": [
-        75.11,
         76.45,
         72.42,
         70.08,
@@ -217,29 +216,29 @@
         75.39,
         77.05,
         77.81,
-        77.29
+        77.29,
+        76.4
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "NVDA",
       "nameKr": "엔비디아",
       "exchange": "NASDAQ",
       "currency": "USD",
-      "price": 141.85,
-      "change": 0.02,
-      "changePct": 0.01,
-      "prevClose": 141.83,
-      "open": 138.655,
-      "dayHigh": 142.29,
-      "dayLow": 137.71,
+      "price": 140.11,
+      "change": -1.74,
+      "changePct": -1.23,
+      "prevClose": 141.85,
+      "open": 141.86,
+      "dayHigh": 143.1506,
+      "dayLow": 139.33,
       "week52High": 239.24,
       "week52Low": 119.22,
       "volume": "1.4억",
-      "rsi": 47.32,
+      "rsi": 46.03,
       "sparkline": [
-        151.72,
         150.57,
         138.81,
         130.87,
@@ -256,29 +255,29 @@
         134.93,
         140.81,
         141.83,
-        141.85
+        141.85,
+        140.11
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "GOOGL",
       "nameKr": "알파벳 A",
       "exchange": "NASDAQ",
       "currency": "USD",
-      "price": 290.16,
-      "change": -2.75,
-      "changePct": -0.94,
-      "prevClose": 292.91,
-      "open": 289.3,
-      "dayHigh": 291.13,
-      "dayLow": 287.11,
+      "price": 285.55,
+      "change": -4.61,
+      "changePct": -1.59,
+      "prevClose": 290.16,
+      "open": 289.37,
+      "dayHigh": 290.4,
+      "dayLow": 284.55,
       "week52High": 353.78,
       "week52Low": 262.57,
-      "volume": "17.1M",
-      "rsi": 53.72,
+      "volume": "23.0M",
+      "rsi": 50.14,
       "sparkline": [
-        291.63,
         291.71,
         285.39,
         287.75,
@@ -295,29 +294,29 @@
         289.92,
         289.42,
         292.91,
-        290.16
+        290.16,
+        285.55
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "TSLA",
       "nameKr": "테슬라",
       "exchange": "NASDAQ",
       "currency": "USD",
-      "price": 385.83,
-      "change": -7.69,
-      "changePct": -1.95,
-      "prevClose": 393.52,
-      "open": 389.03,
-      "dayHigh": 391.25,
-      "dayLow": 379.78,
+      "price": 384.24,
+      "change": -1.59,
+      "changePct": -0.41,
+      "prevClose": 385.83,
+      "open": 385.59,
+      "dayHigh": 389.6,
+      "dayLow": 382.97,
       "week52High": 424.76,
       "week52Low": 343.69,
-      "volume": "22.0M",
-      "rsi": 51.7,
+      "volume": "15.7M",
+      "rsi": 50.96,
       "sparkline": [
-        424.59,
         424.76,
         410.65,
         368.12,
@@ -334,10 +333,11 @@
         392.16,
         394.02,
         393.52,
-        385.83
+        385.83,
+        384.24
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "SPCX",
@@ -347,19 +347,18 @@
       "isNewlyListed": true,
       "ipoDate": "2026-06-12",
       "ipoPrice": 135,
-      "price": 154.47,
-      "change": -0.68,
-      "changePct": -0.44,
-      "prevClose": 155.15,
-      "open": 155.305,
-      "dayHigh": 156.75,
-      "dayLow": 152.48,
+      "price": 154.5,
+      "change": 0.03,
+      "changePct": 0.02,
+      "prevClose": 154.47,
+      "open": 154.48,
+      "dayHigh": 159.05,
+      "dayLow": 152.9,
       "week52High": 171.92,
       "week52Low": 123.62,
-      "volume": "62.8M",
-      "rsi": 61.24,
+      "volume": "85.1M",
+      "rsi": 61.35,
       "sparkline": [
-        139.87,
         138.74,
         132.01,
         128.2,
@@ -376,10 +375,11 @@
         150.35,
         154.91,
         155.15,
-        154.47
+        154.47,
+        154.5
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "TLTW",
@@ -387,19 +387,18 @@
       "exchange": "AMEX",
       "currency": "USD",
       "isETF": true,
-      "price": 20.6,
+      "price": 20.58,
       "change": -0.02,
-      "changePct": -0.12,
-      "prevClose": 20.625,
-      "open": 20.61,
-      "dayHigh": 20.6599,
-      "dayLow": 20.575,
+      "changePct": -0.1,
+      "prevClose": 20.6,
+      "open": 20.52,
+      "dayHigh": 20.58,
+      "dayLow": 20.52,
       "week52High": 21.15,
       "week52Low": 19.885,
-      "volume": "1.6M",
-      "rsi": 42.03,
+      "volume": "1.5M",
+      "rsi": 41.27,
       "sparkline": [
-        20.54,
         20.53,
         20.69,
         20.74,
@@ -416,10 +415,11 @@
         20.65,
         20.67,
         20.625,
-        20.6
+        20.6,
+        20.58
       ],
       "foreignRate": null,
-      "latestDate": "20261228"
+      "latestDate": "20261229"
     },
     {
       "ticker": "473330",
@@ -427,19 +427,18 @@
       "exchange": "KOSPI",
       "currency": "KRW",
       "isETF": true,
-      "price": 7315,
-      "change": -34,
-      "changePct": -0.46,
-      "prevClose": 7349,
-      "open": 7365,
-      "dayHigh": 7365,
-      "dayLow": 7295,
+      "price": 7335,
+      "change": 45,
+      "changePct": 0.62,
+      "prevClose": 7290,
+      "open": 7300,
+      "dayHigh": 7340,
+      "dayLow": 7280,
       "week52High": 7577,
       "week52Low": 6897,
-      "volume": "79.3K",
-      "rsi": 46.36,
+      "volume": "45.6K",
+      "rsi": 48.68,
       "sparkline": [
-        7235,
         7260,
         7220,
         7290,
@@ -456,10 +455,11 @@
         7364,
         7345,
         7349,
-        7315
+        7290,
+        7335
       ],
-      "foreignRate": 0.01,
-      "latestDate": "20261229"
+      "foreignRate": null,
+      "latestDate": "20261230"
     }
   ],
   "krStocks": [
@@ -468,19 +468,18 @@
       "nameKr": "삼성전자",
       "exchange": "KOSPI",
       "currency": "KRW",
-      "price": 180600,
-      "change": 1500,
-      "changePct": 0.84,
-      "prevClose": 179100,
-      "open": 179000,
-      "dayHigh": 181800,
-      "dayLow": 178300,
+      "price": 176300,
+      "change": -4100,
+      "changePct": -2.27,
+      "prevClose": 180400,
+      "open": 177300,
+      "dayHigh": 177600,
+      "dayLow": 175300,
       "week52High": 276000,
       "week52Low": 166900,
-      "volume": "7.9M",
-      "rsi": 45.58,
+      "volume": "3.6M",
+      "rsi": 42.72,
       "sparkline": [
-        200000,
         190900,
         186100,
         186200,
@@ -497,29 +496,29 @@
         182300,
         183900,
         179100,
-        180600
+        180400,
+        176300
       ],
-      "foreignRate": 45.54,
-      "latestDate": "20261229"
+      "foreignRate": 45.5,
+      "latestDate": "20261230"
     },
     {
       "ticker": "000660",
       "nameKr": "SK하이닉스",
       "exchange": "KOSPI",
       "currency": "KRW",
-      "price": 1170000,
-      "change": 51000,
-      "changePct": 4.56,
-      "prevClose": 1119000,
-      "open": 1154000,
-      "dayHigh": 1183000,
-      "dayLow": 1154000,
+      "price": 1120500,
+      "change": -35500,
+      "changePct": -3.07,
+      "prevClose": 1156000,
+      "open": 1123000,
+      "dayHigh": 1124000,
+      "dayLow": 1110000,
       "week52High": 1842000,
       "week52Low": 1014000,
-      "volume": "1.2M",
-      "rsi": 46.05,
+      "volume": "488.3K",
+      "rsi": 41.96,
       "sparkline": [
-        1332000,
         1268000,
         1227000,
         1261000,
@@ -536,10 +535,11 @@
         1187000,
         1175000,
         1119000,
-        1170000
+        1156000,
+        1120500
       ],
-      "foreignRate": 49.1,
-      "latestDate": "20261229"
+      "foreignRate": 49.05,
+      "latestDate": "20261230"
     }
   ]
 }
