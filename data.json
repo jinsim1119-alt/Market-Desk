@@ -1,7 +1,7 @@
 {
   "meta": {
-    "asOf": "2027-01-01 10:46 KST",
-    "generatedAt": "2027-01-01T01:46:20.881Z",
+    "asOf": "2027-01-02 10:48 KST",
+    "generatedAt": "2027-01-02T01:48:06.596Z",
     "source": "Npay · CNBC · ECB · CNN",
     "marketStatus": {
       "us": {
@@ -36,8 +36,8 @@
       "label": "PHLX 반도체",
       "region": "US",
       "value": 9339.92,
-      "change": -151.43,
-      "changePct": -1.6
+      "change": 0,
+      "changePct": 0
     },
     {
       "id": "usdkrw",
@@ -85,56 +85,56 @@
   ],
   "fearGreed": {
     "value": 41,
-    "valueExact": 40.77,
+    "valueExact": 40.69,
     "label": "Fear",
-    "asOf": "2026-12-31T23:59:57+00:00",
+    "asOf": "2027-01-01T01:00:00+00:00",
     "previous": {
-      "yesterday": 44,
+      "yesterday": 41,
       "weekAgo": 52,
-      "monthAgo": 30,
+      "monthAgo": 32,
       "yearAgo": 43
     },
     "components": [
       {
         "name": "Market Momentum",
         "desc": "S&P 500 vs 125일 이평선",
-        "value": 46,
-        "label": "Neutral"
+        "value": 39,
+        "label": "Fear"
       },
       {
         "name": "Stock Price Strength",
         "desc": "52주 신고가/신저가",
-        "value": 37,
+        "value": 43,
         "label": "Fear"
       },
       {
         "name": "Stock Price Breadth",
         "desc": "McClellan Volume Summation",
-        "value": 48,
+        "value": 47,
         "label": "Neutral"
       },
       {
         "name": "Put/Call Options",
         "desc": "5일 평균 풋콜 비율",
-        "value": 39,
-        "label": "Fear"
-      },
-      {
-        "name": "Market Volatility",
-        "desc": "VIX 및 50일 이평",
         "value": 50,
         "label": "Neutral"
       },
       {
+        "name": "Market Volatility",
+        "desc": "VIX 및 50일 이평",
+        "value": 34,
+        "label": "Fear"
+      },
+      {
         "name": "Safe Haven Demand",
         "desc": "주식 vs 채권 20일 수익률",
-        "value": 41,
+        "value": 38,
         "label": "Fear"
       },
       {
         "name": "Junk Bond Demand",
         "desc": "투자등급-정크본드 스프레드",
-        "value": 32,
+        "value": 42,
         "label": "Fear"
       }
     ]
